@@ -1,6 +1,6 @@
 # CS255-System-Analysis-and-Design
 
-Throughout this course, software that was later named DriverPass had to be built for a client who was a business owner and had an IT Officer within his staff.
+  Throughout this course, software that was later named DriverPass had to be built for a client who was a business owner and had an IT Officer within his staff.
 Their vision that they wanted to bring to life was an online website and system that could schedule driving lessons for customers, and accept payment of course, to help new drivers get their Driver's License and pass the test the DMV has to offer. Liam, the business owner, saw an opening in the market to training new drivers.
 Throughout the documents detailing the Business Requirements as well as the System Design, I particularly took a liking towards the UML Diagrams in the System Design Document. The UML Activity Diagrams that detailed tasks such as the "Log-in" phase on the website, as well as the "Schedule Driving Lesson" portion, really showcase the step-by-step process a system and website must go through to ensure that the customer can navigate throughout the website seamlessly.
 The UML Use Case diagram I would pay special attention to, say, for other projects, as I would like to really explore more of what a business owner may want from the system they want built, so that I can build a more complex and complete UML Use Case diagram.
